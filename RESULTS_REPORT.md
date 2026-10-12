@@ -135,7 +135,7 @@ Locked decision: per-letter gradients are accumulated and the update applied onc
 2. Stress "best guess" accuracy (secondary)
 3. "Perfect match" rate, margin 0.1 (strict diagnostic)
 
-"Best guess" decoding: cosine/angle-based, matching the benchmark definition — an output is correct if closer (smallest angle) to the correct phoneme code than to any other phoneme code. Implemented (`nettalk/eval.py`) as cosine similarity against the full phoneme inventory, not just the subset present in a specific split.
+"Best guess" decoding: cosine/angle-based, matching the benchmark definition: an output is correct if closer (smallest angle) to the correct phoneme code than to any other phoneme code. Implemented (`nettalk/eval.py`) as cosine similarity against the full phoneme inventory, not just the subset present in a specific split.
 
 ## Reproducing the 1987 dictionary results
 
