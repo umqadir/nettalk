@@ -158,7 +158,7 @@ Figure: `figs/paper_target_comparison.png`
 | 2-layer pass 1 (full dict) | 87.00 | 84.82 |
 | 2-layer pass 11 (full dict) | 91.00 | 88.79 |
 
-Generalization pass 1 and pass 5 (full dict): scored on the full dictionary including the words trained on in the preceding passes, as in Sejnowski and Rosenberg (1987). Pass 0: scored before any training on the dictionary; the full dictionary includes the 1,000 pretraining words (unseen words only: 78.1, `holdout_phoneme_best_guess` in `results/generalization_dictionary_passes.csv`).
+Generalization pass 1 and pass 5 (full dict): scored on the full dictionary including the words trained on in the preceding passes, as in Sejnowski and Rosenberg (1987). Pass 0: scored before any training on the dictionary; the full dictionary includes the 1,000 pretraining words (unseen words only: 78.1, `holdout_phoneme_best_guess` in `results/generalization_dictionary_passes.csv`). The 2-layer pass 1 and pass 11 rows are scored the same way.
 
 ![Paper targets vs reproduced results](figs/paper_target_comparison.png)
 
