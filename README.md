@@ -34,6 +34,8 @@ Best-guess accuracy uses the paper's angle-based decode: nearest phoneme code by
 | Full-dictionary generalization, pass 5 | 90.0 | 89.3 |
 | Two hidden layers (80,80), 1000 words (train) | 97.0 | 97.9 |
 
+Full-dictionary pass 1 and pass 5: scored on the full dictionary including the words trained on in the preceding passes, as in Sejnowski and Rosenberg (1987). Pass 0: scored before any training on the dictionary; the full dictionary includes the 1,000 pretraining words (unseen words only: 78.1, `holdout_phoneme_best_guess` in `results/generalization_dictionary_passes.csv`).
+
 Divergences (window-size sweep, deep-net generalization) are logged in [RESULTS_REPORT.md](RESULTS_REPORT.md), with every experiment, its knobs, and the locked decisions and exclusions.
 
 The paper says "accumulate over letters, update once per word" without specifying normalization. This reproduction sums rather than averages, which is what reaches 98%.
